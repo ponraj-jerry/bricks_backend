@@ -1,0 +1,56 @@
+[
+  {
+    "id": "task-1",
+    "title": "Establish Project Directories",
+    "description": "Create the root directory nextjs-express-app and configure frontend and backend folders.",
+    "status": "done",
+    "priority": "high",
+    "dueDate": "2026-06-19",
+    "createdAt": "2026-06-18T10:00:00.000Z"
+  },
+  {
+    "id": "task-2",
+    "title": "Design Dashboard Architecture",
+    "description": "Plan key components like Sidebar, MetricCard, KanbanBoard, and Analytics Chart for Next.js.",
+    "status": "done",
+    "priority": "medium",
+    "dueDate": "2026-06-20",
+    "createdAt": "2026-06-18T11:00:00.000Z"
+  },
+  {
+    "id": "task-3",
+    "title": "Setup Express API Server",
+    "description": "Configure server.js, request logger middleware, CORS configuration, and local JSON db store.",
+    "status": "in-progress",
+    "priority": "high",
+    "dueDate": "2026-06-21",
+    "createdAt": "2026-06-18T12:00:00.000Z"
+  },
+  {
+    "id": "task-4",
+    "title": "Implement Styling System",
+    "description": "Write globals.css containing CSS variables for primary HSL colors, dark/light theme, and card shadow elevation tokens.",
+    "status": "in-review",
+    "priority": "low",
+    "dueDate": "2026-06-22",
+    "createdAt": "2026-06-18T13:00:00.000Z"
+  },
+  {
+    "id": "task-5",
+    "title": "Integrate API Fetch Layer",
+    "description": "Configure Next.js config proxy settings and write fetch hook/logic to sync tasks client-side with the Express backend.",
+    "status": "todo",
+    "priority": "high",
+    "dueDate": "2026-06-23",
+    "createdAt": "2026-06-18T14:00:00.000Z"
+  },
+  {
+    "id": "task-6",
+    "title": "Build CSS Grid Analytics Chart",
+    "description": "Implement a gorgeous custom pure-CSS chart representing completed vs open tasks without heavy external chart libraries.",
+    "status": "todo",
+    "priority": "medium",
+    "dueDate": "2026-06-25",
+    "createdAt": "2026-06-18T15:00:00.000Z"
+  }
+]
